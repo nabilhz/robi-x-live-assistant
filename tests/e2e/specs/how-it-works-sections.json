@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "how-it-works-sections",
+    "kind": "interactive",
+    "goal": "The How It Works page shows the title, three numbered steps, the three output cards and the Ask Robi light section",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the How It Works page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "HOW IT WORKS"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "JOIN THE CONVERSATION"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "ROBI-X LISTENS AND TRANSLATES"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "EVERYONE LEAVES WITH THE SAME UNDERSTANDING"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "CHOOSE THE OUTPUT YOU NEED"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Short Overview"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Q&A Summary"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Custom Brief"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "ASK ROBI"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Powered by TMU · TeleMeetUp Enablement Platform"
+      }
+    ]
+  }
+}

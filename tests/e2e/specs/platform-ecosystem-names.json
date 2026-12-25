@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "platform-ecosystem-names",
+    "kind": "interactive",
+    "goal": "The Platform page ecosystem links show names instead of addresses",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Platform page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Robi Care"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "TeleMeetUp"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Morshid"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "TMU AI DAO"
+      },
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "link",
+          "name": "Robi Care"
+        }
+      },
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "link",
+          "name": "TeleMeetUp"
+        }
+      },
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "link",
+          "name": "Morshid"
+        }
+      },
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "link",
+          "name": "TMU AI DAO"
+        }
+      }
+    ]
+  }
+}

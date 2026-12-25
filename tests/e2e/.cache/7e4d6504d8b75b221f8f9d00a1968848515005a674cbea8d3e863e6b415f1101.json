@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T16:30:55.111Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Do I need to install anything?\"",
+        "target": {
+          "role": "button",
+          "name": "Do I need to install anything?"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "get-started-page.e2e.ts::get-started-page",
+      "targetId": "web",
+      "instructionDigest": "3346d4bfe39d2bb56f6b90d6ae9b6c9aa45ceeae70f582fd4aa25f454b3882cf",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the FAQ question \"Do I need to install anything?\"; it expanded and now shows the answer: \"No. Robi-X runs in the browser. On Android you can also install it from Google Play.\"",
+    "startPath": "/get-started",
+    "endPath": "/get-started",
+    "endAnchors": [
+      {
+        "text": "No. Robi-X runs in the browser. On Android you can also install it from Google Play."
+      },
+      {
+        "role": "button",
+        "name": "Do I need to install anything?",
+        "states": [
+          "expanded"
+        ]
+      },
+      {
+        "role": "region",
+        "name": "Do I need to install anything?"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Do I need to install anything?"
+      }
+    ],
+    "endWaitMs": 10709,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

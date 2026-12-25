@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "platform-label",
+    "kind": "interactive",
+    "goal": "The Platform page label above GO FURTHER WITH TMUDFD reads NO-CODE AI AGENTS",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Platform page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "NO-CODE AI AGENTS"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "GO FURTHER WITH TMUDFD"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "THE OPEN LAYER"
+      }
+    ]
+  }
+}

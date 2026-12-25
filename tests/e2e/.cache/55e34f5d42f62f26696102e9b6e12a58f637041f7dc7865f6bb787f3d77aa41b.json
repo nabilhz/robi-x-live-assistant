@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T18:40:23.875Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"How It Works\"",
+        "target": {
+          "role": "link",
+          "name": "How It Works"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "page-titles-larger.e2e.ts::page-titles-larger",
+      "targetId": "web",
+      "instructionDigest": "3e9fd100082951d6764f8e796631a72d0d7d7d98cdf991a62515349163ce5b2f",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"How It Works\" in the primary nav; the app navigated to /how-it-works showing the \"HOW IT WORKS\" heading and its steps.",
+    "startPath": "/",
+    "endPath": "/how-it-works",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · HOW IT WORKS"
+      },
+      {
+        "role": "heading",
+        "name": "HOW IT WORKS"
+      },
+      {
+        "text": "Robi-X works inside the conversation, while it happens. Here is what that looks like."
+      },
+      {
+        "role": "heading",
+        "name": "JOIN THE CONVERSATION"
+      },
+      {
+        "text": "People join from the app, from the web, or with a simple phone call from inside the session."
+      },
+      {
+        "role": "heading",
+        "name": "ROBI-X LISTENS AND TRANSLATES"
+      },
+      {
+        "text": "Robi-X follows the conversation in real time and translates for each participant in their own language."
+      },
+      {
+        "role": "heading",
+        "name": "EVERYONE LEAVES WITH THE SAME UNDERSTANDING"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "AI-ASSISTED · HUMAN-LED · BUILT FOR REAL CONVERSATIONS"
+      },
+      {
+        "text": "THE AI THAT JOINS THE CONVERSATION"
+      },
+      {
+        "role": "heading",
+        "name": "BE IN THE MOMENT. ROBI-X REMEMBERS IT."
+      },
+      {
+        "text": "Robi-X joins the conversation as it happens. It listens, translates across 100+ languages, and gives every participant a clear summary in their own language. It assists. People decide."
+      },
+      {
+        "role": "link",
+        "name": "Explore Use Cases"
+      },
+      {
+        "role": "image",
+        "name": "Two people of different backgrounds smiling face to face at a café table, a phone between them showing live captions in two languages with a small Robi-X label"
+      },
+      {
+        "role": "heading",
+        "name": "WHERE ROBI-X HELPS"
+      },
+      {
+        "role": "heading",
+        "name": "A CHANCE CONVERSATION"
+      }
+    ],
+    "endWaitMs": 11713,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

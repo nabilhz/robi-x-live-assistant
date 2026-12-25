@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T16:30:36.820Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Why Robi-X\"",
+        "target": {
+          "role": "link",
+          "name": "Why Robi-X"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "nav-links-pages.e2e.ts::nav-links-pages",
+      "targetId": "web",
+      "instructionDigest": "e1a70d52a20ed69a1585ff85cc2ca54d83e2d8a389068e4e8ed9b4b872313b5d",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "The Why Robi-X link navigated to /why-robi-x, showing the \"ROBI-X · WHY ROBI-X\" page with heading \"AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT.\" and the comparison table.",
+    "startPath": "/",
+    "endPath": "/why-robi-x",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · WHY ROBI-X"
+      },
+      {
+        "role": "heading",
+        "name": "AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT."
+      },
+      {
+        "text": "Most AI tools sit outside the conversation. You talk, then you copy the transcript in, then you read a summary that was written by something that was never there. Robi-X is different. It is present while people speak, and it works for the people in the room."
+      },
+      {
+        "role": "heading",
+        "name": "A DIFFERENT KIND OF ASSISTANT"
+      },
+      {
+        "role": "columnheader",
+        "name": "General AI assistants"
+      },
+      {
+        "role": "columnheader",
+        "name": "Robi-X"
+      },
+      {
+        "text": "Works after the conversation is over."
+      },
+      {
+        "text": "Works while the conversation is happening."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "AI-ASSISTED · HUMAN-LED · BUILT FOR REAL CONVERSATIONS"
+      },
+      {
+        "text": "ROBI-X · AI CONVERSATION ASSISTANT"
+      },
+      {
+        "role": "heading",
+        "name": "EVERY CONVERSATION, UNDERSTOOD."
+      },
+      {
+        "text": "Robi-X listens inside real conversations, translates across 100+ languages, and gives every participant a clear summary in their own language. It assists. People decide."
+      },
+      {
+        "role": "link",
+        "name": "Explore Use Cases"
+      },
+      {
+        "role": "image",
+        "name": "A group of colleagues in conversation around a table, listening to one another"
+      },
+      {
+        "role": "heading",
+        "name": "WHERE ROBI-X HELPS"
+      },
+      {
+        "role": "heading",
+        "name": "A Chance Conversation"
+      }
+    ],
+    "endWaitMs": 10162,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

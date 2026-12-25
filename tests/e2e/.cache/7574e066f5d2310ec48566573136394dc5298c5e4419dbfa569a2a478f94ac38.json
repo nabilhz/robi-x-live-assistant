@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T16:15:57.036Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Privacy\"",
+        "target": {
+          "role": "link",
+          "name": "Privacy"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "nav-links-pages.e2e.ts::nav-links-pages",
+      "targetId": "web",
+      "instructionDigest": "2387d4d92f1c6fcd2c49ec382dc0ff083e22971126296c11badfe9dbf2309aea",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the \"Privacy\" nav link; the app navigated to /privacy and shows the heading \"AI ASSISTS. PEOPLE DECIDE.\"",
+    "startPath": "/platform",
+    "endPath": "/privacy",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "AI ASSISTS. PEOPLE DECIDE."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "THE PLATFORM"
+      }
+    ],
+    "endWaitMs": 10593,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

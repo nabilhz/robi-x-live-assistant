@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "nav-links-pages",
+    "kind": "interactive",
+    "goal": "The fixed nav links reach the remaining pages and the footer appears on each",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page",
+      "Press Why Robi-X",
+      "Press Platform",
+      "Press Privacy"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "WHERE ROBI-X HELPS"
+      },
+      {
+        "afterStep": 1,
+        "assert": "The screen shows \"WHY ROBI-X\""
+      },
+      {
+        "afterStep": 2,
+        "expectText": "THE PLATFORM"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "AI ASSISTS. PEOPLE DECIDE."
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Powered by TMU · TeleMeetUp Enablement Platform"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "hello@tmu.ai"
+      }
+    ]
+  }
+}

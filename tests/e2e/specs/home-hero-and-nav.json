@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-hero-and-nav",
+    "kind": "interactive",
+    "goal": "The Home page shows the new café hero photograph with Robi-X on the phone, the larger navigation names and the larger hero headline on 3 lines",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "BE IN THE MOMENT."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "ROBI-X REMEMBERS IT."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Use Cases"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "How It Works"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Why Robi-X"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Platform"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Privacy"
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "role": "image",
+          "name": "Two people of different backgrounds smiling face to face at a café table, a phone between them showing live captions in two languages with a small Robi-X label",
+          "count": 1
+        }
+      },
+      {
+        "afterStep": 0,
+        "assert": "The hero headline renders on 3 lines on desktop and the hero photograph is fully visible beside it"
+      }
+    ]
+  }
+}

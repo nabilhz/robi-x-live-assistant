@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-hero-headline-fits",
+    "kind": "static",
+    "goal": "The Home hero headline shows every word fully visible on three lines beside the image",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "BE IN THE MOMENT."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "ROBI-X"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "REMEMBERS IT."
+      },
+      {
+        "afterStep": 0,
+        "assert": "The hero headline is rendered at 64px on desktop and a smaller size on mobile, occupies three lines, and no word is clipped or hidden behind the hero image."
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T18:41:06.433Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Why Robi-X\"",
+        "target": {
+          "role": "link",
+          "name": "Why Robi-X"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "page-titles-larger.e2e.ts::page-titles-larger",
+      "targetId": "web",
+      "instructionDigest": "e1c53b82e6eb634424f1c4325ecc17d4cdb409f90a22c614b9070c4753542732",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Why Robi-X\" in the primary nav; the app navigated to /why-robi-x showing the \"ROBI-X · WHY ROBI-X\" label and the heading \"AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT.\"",
+    "startPath": "/how-it-works",
+    "endPath": "/why-robi-x",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · WHY ROBI-X"
+      },
+      {
+        "role": "heading",
+        "name": "AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT."
+      },
+      {
+        "text": "Most AI tools sit outside the conversation. You talk, then you copy the transcript in, then you read a summary that was written by something that was never there. Robi-X is different. It is present while people speak, and it works for the people in the room."
+      },
+      {
+        "role": "heading",
+        "name": "A DIFFERENT KIND OF ASSISTANT"
+      },
+      {
+        "role": "columnheader",
+        "name": "General AI assistants"
+      },
+      {
+        "text": "Robi-X"
+      },
+      {
+        "text": "Works after the conversation is over."
+      },
+      {
+        "text": "Works while the conversation is happening."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "ROBI-X · HOW IT WORKS"
+      },
+      {
+        "role": "heading",
+        "name": "HOW IT WORKS"
+      },
+      {
+        "text": "Robi-X works inside the conversation, while it happens. Here is what that looks like."
+      },
+      {
+        "role": "heading",
+        "name": "JOIN THE CONVERSATION"
+      },
+      {
+        "text": "People join from the app, from the web, or with a simple phone call from inside the session."
+      },
+      {
+        "role": "heading",
+        "name": "ROBI-X LISTENS AND TRANSLATES"
+      },
+      {
+        "text": "Robi-X follows the conversation in real time and translates for each participant in their own language."
+      },
+      {
+        "role": "heading",
+        "name": "EVERYONE LEAVES WITH THE SAME UNDERSTANDING"
+      }
+    ],
+    "endWaitMs": 10906,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

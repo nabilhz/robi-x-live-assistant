@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "nav-get-started",
+    "kind": "interactive",
+    "goal": "The navigation Get Started button opens the Get Started page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page",
+      "Press the Get Started button in the navigation bar"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "BE IN THE MOMENT. ROBI-X REMEMBERS IT."
+      },
+      {
+        "afterStep": 1,
+        "expectText": "START YOUR FIRST CONVERSATION WITH ROBI-X"
+      },
+      {
+        "afterStep": 1,
+        "expectPath": "/get-started"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-hero-image",
+    "kind": "static",
+    "goal": "The Home page shows the new photorealistic hero image and a larger main title",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Robi-X"
+      },
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "image",
+          "name": "Two people of different backgrounds smiling face to face at a café table, a phone between them showing live captions in two languages with a small Robi-X label"
+        }
+      },
+      {
+        "afterStep": 0,
+        "assert": "The hero image renders as a photograph (not an illustration) and the main page title is visibly larger than the navigation page names"
+      }
+    ]
+  }
+}

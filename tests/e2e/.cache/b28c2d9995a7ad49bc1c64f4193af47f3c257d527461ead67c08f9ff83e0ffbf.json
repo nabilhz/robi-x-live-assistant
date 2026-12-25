@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T17:38:48.034Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Use Cases\"",
+        "target": {
+          "role": "link",
+          "name": "Use Cases"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "use-cases-story-image.e2e.ts::use-cases-story-image",
+      "targetId": "web",
+      "instructionDigest": "dbfe18db8177b236f15ecf6ec7f9b797f3d5294becf71fdf1a615edb54932809",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"Use Cases\" nav link; the app navigated to /use-cases showing the USE CASES page with the four story sections (A Chance Conversation, The Lecture Hall, The Seminar, A Moment at Home) and their images.",
+    "startPath": "/",
+    "endPath": "/use-cases",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · USE CASES"
+      },
+      {
+        "role": "heading",
+        "name": "USE CASES"
+      },
+      {
+        "text": "Robi-X works inside real conversations. Here are four moments where it changes what people take away."
+      },
+      {
+        "text": "A CHANCE CONVERSATION"
+      },
+      {
+        "role": "heading",
+        "name": "TWO PEOPLE. TWO LANGUAGES. ONE CLEAR CONVERSATION."
+      },
+      {
+        "text": "The moment"
+      },
+      {
+        "text": "You meet someone who could matter, a partner, a supplier, a new neighbour, but you don't share a language."
+      },
+      {
+        "text": "With Robi-X"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "AI-ASSISTED · HUMAN-LED · BUILT FOR REAL CONVERSATIONS"
+      },
+      {
+        "text": "THE AI THAT JOINS THE CONVERSATION"
+      },
+      {
+        "role": "heading",
+        "name": "BE IN THE MOMENT. ROBI-X REMEMBERS IT."
+      },
+      {
+        "text": "Robi-X joins the conversation as it happens. It listens, translates across 100+ languages, and gives every participant a clear summary in their own language. It assists. People decide."
+      },
+      {
+        "role": "link",
+        "name": "Explore Use Cases"
+      },
+      {
+        "role": "image",
+        "name": "Two people of different backgrounds talking face to face at a café table, one holding a phone between them"
+      },
+      {
+        "role": "heading",
+        "name": "WHERE ROBI-X HELPS"
+      },
+      {
+        "role": "heading",
+        "name": "A CHANCE CONVERSATION"
+      }
+    ],
+    "endWaitMs": 10803,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T18:57:17.030Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Privacy\"",
+        "target": {
+          "role": "link",
+          "name": "Privacy"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "inner-page-titles-72px.e2e.ts::inner-page-titles-72px",
+      "targetId": "web",
+      "instructionDigest": "a00b5b0e6acf9caf68bf34e315f9c5477f4d52167ffc47ef671255535702f3c2",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"Privacy\" nav link; the app navigated to /privacy showing the \"ROBI-X · PRIVACY\" eyebrow, the \"AI ASSISTS. PEOPLE DECIDE.\" heading, and the \"FOUR PRINCIPLES\" section with four articles.",
+    "startPath": "/platform",
+    "endPath": "/privacy",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · PRIVACY"
+      },
+      {
+        "role": "heading",
+        "name": "AI ASSISTS. PEOPLE DECIDE."
+      },
+      {
+        "text": "Robi-X is built to support people in their conversations, never to replace their judgment."
+      },
+      {
+        "text": "OUR PRINCIPLES"
+      },
+      {
+        "role": "heading",
+        "name": "FOUR PRINCIPLES"
+      },
+      {
+        "role": "heading",
+        "name": "PEOPLE STAY IN CONTROL"
+      },
+      {
+        "text": "Robi-X prepares summaries and answers. People decide what to keep, share or act on."
+      },
+      {
+        "role": "heading",
+        "name": "EVERYONE KNOWS ROBI-X IS THERE"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "ROBI-X · THE PLATFORM"
+      },
+      {
+        "role": "heading",
+        "name": "BUILT ON THE TMU · TELEMEETUP ENABLEMENT PLATFORM"
+      },
+      {
+        "text": "Robi-X runs on the same platform behind Robi Care and Morshid, so every Robi-X conversation comes with everything TeleMeetUp already delivers."
+      },
+      {
+        "role": "heading",
+        "name": "HD VIDEO AND CLEAR AUDIO"
+      },
+      {
+        "text": "From the app, the web, or a simple phone call."
+      },
+      {
+        "role": "heading",
+        "name": "DIAL ANY PHONE NUMBER"
+      },
+      {
+        "text": "Bring anyone into the session with one call."
+      },
+      {
+        "role": "heading",
+        "name": "REAL-TIME TRANSLATION"
+      }
+    ],
+    "endWaitMs": 10693,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

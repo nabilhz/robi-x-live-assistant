@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "privacy-page",
+    "kind": "interactive",
+    "goal": "Privacy page shows the new title, intro and four principle cards",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Privacy page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "AI ASSISTS. PEOPLE DECIDE."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Robi-X is built to support people in their conversations, never to replace their judgment."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "PEOPLE STAY IN CONTROL"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "EVERYONE KNOWS ROBI-X IS THERE"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "PLATFORM GOVERNANCE"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "NOT A MEDICAL OR LEGAL ADVISOR"
+      }
+    ]
+  }
+}

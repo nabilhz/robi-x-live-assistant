@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T16:56:41.791Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Platform\"",
+        "target": {
+          "role": "link",
+          "name": "Platform"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "platform-page-content.e2e.ts::platform-page-content",
+      "targetId": "web",
+      "instructionDigest": "9d948e57354ed02ce244babdcac43093d1869edcc5afbfc9b6ef308c5998940e",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"Platform\" nav link; the app navigated to /platform showing \"ROBI-X · THE PLATFORM\" with the \"BUILT ON THE TMU · TELEMEETUP ENABLEMENT PLATFORM\" heading and feature cards (HD video, dial any phone number, real-time translation, translated chat, screen sharing, recording and transcript) p…",
+    "startPath": "/",
+    "endPath": "/platform",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · THE PLATFORM"
+      },
+      {
+        "role": "heading",
+        "name": "BUILT ON THE TMU · TELEMEETUP ENABLEMENT PLATFORM"
+      },
+      {
+        "text": "Robi-X runs on the same platform behind Robi Care and Morshid, so every Robi-X conversation comes with everything TeleMeetUp already delivers."
+      },
+      {
+        "role": "heading",
+        "name": "HD VIDEO AND CLEAR AUDIO"
+      },
+      {
+        "text": "From the app, the web, or a simple phone call."
+      },
+      {
+        "role": "heading",
+        "name": "DIAL ANY PHONE NUMBER"
+      },
+      {
+        "text": "Bring anyone into the session with one call."
+      },
+      {
+        "role": "heading",
+        "name": "REAL-TIME TRANSLATION"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "AI-ASSISTED · HUMAN-LED · BUILT FOR REAL CONVERSATIONS"
+      },
+      {
+        "text": "THE AI THAT JOINS THE CONVERSATION"
+      },
+      {
+        "role": "heading",
+        "name": "BE IN THE MOMENT. ROBI-X REMEMBERS IT."
+      },
+      {
+        "text": "Robi-X joins the conversation as it happens. It listens, translates across 100+ languages, and gives every participant a clear summary in their own language. It assists. People decide."
+      },
+      {
+        "role": "link",
+        "name": "Explore Use Cases"
+      },
+      {
+        "role": "image",
+        "name": "A group of colleagues in conversation around a table, listening to one another"
+      },
+      {
+        "role": "heading",
+        "name": "WHERE ROBI-X HELPS"
+      },
+      {
+        "role": "heading",
+        "name": "A CHANCE CONVERSATION"
+      }
+    ],
+    "endWaitMs": 10842,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

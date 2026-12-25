@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "why-robi-x-page",
+    "kind": "interactive",
+    "goal": "Open the Why Robi-X page and read its title, comparison table, highlight cards and closing line",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "startPath": "/why-robi-x",
+    "steps": [
+      "Open the Why Robi-X page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "General AI assistants"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Works while the conversation is happening."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "PRESENT, NOT AFTERWARDS"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "The conversation belongs to the people in it. Robi-X makes sure it is not lost."
+      }
+    ]
+  }
+}

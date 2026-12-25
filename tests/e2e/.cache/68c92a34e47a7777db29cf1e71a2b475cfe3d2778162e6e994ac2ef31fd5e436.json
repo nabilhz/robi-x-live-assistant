@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T18:57:17.031Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Get Started\"",
+        "target": {
+          "role": "link",
+          "name": "Get Started"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "inner-page-titles-72px.e2e.ts::inner-page-titles-72px",
+      "targetId": "web",
+      "instructionDigest": "f96aeb5f29afd091a60560c483e00f9d1f13c46147de3baf81034c9313bdfc16",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"Get Started\" nav link; the app navigated to /get-started showing the \"ROBI-X · GET STARTED\" eyebrow, the \"START YOUR FIRST CONVERSATION WITH ROBI-X\" heading, the three numbered steps, FAQ accordion, and the \"BRING ROBI-X TO YOUR ORGANISATION\" section.",
+    "startPath": "/privacy",
+    "endPath": "/get-started",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · GET STARTED"
+      },
+      {
+        "role": "heading",
+        "name": "START YOUR FIRST CONVERSATION WITH ROBI-X"
+      },
+      {
+        "role": "heading",
+        "name": "CREATE YOUR ACCOUNT"
+      },
+      {
+        "text": "Sign up on the TMU · TeleMeetUp platform."
+      },
+      {
+        "role": "heading",
+        "name": "START A SESSION"
+      },
+      {
+        "text": "From the app, the web, or by calling someone in."
+      },
+      {
+        "role": "heading",
+        "name": "LET ROBI-X LISTEN"
+      },
+      {
+        "text": "Stay in the moment. Robi-X takes care of the rest."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "ROBI-X · PRIVACY"
+      },
+      {
+        "role": "heading",
+        "name": "AI ASSISTS. PEOPLE DECIDE."
+      },
+      {
+        "text": "Robi-X is built to support people in their conversations, never to replace their judgment."
+      },
+      {
+        "text": "OUR PRINCIPLES"
+      },
+      {
+        "role": "heading",
+        "name": "FOUR PRINCIPLES"
+      },
+      {
+        "role": "heading",
+        "name": "PEOPLE STAY IN CONTROL"
+      },
+      {
+        "text": "Robi-X prepares summaries and answers. People decide what to keep, share or act on."
+      },
+      {
+        "role": "heading",
+        "name": "EVERYONE KNOWS ROBI-X IS THERE"
+      }
+    ],
+    "endWaitMs": 10753,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

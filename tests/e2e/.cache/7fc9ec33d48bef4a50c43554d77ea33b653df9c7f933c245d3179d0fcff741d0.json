@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T16:46:19.070Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Privacy\"",
+        "target": {
+          "role": "link",
+          "name": "Privacy"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "privacy-page.e2e.ts::privacy-page",
+      "targetId": "web",
+      "instructionDigest": "bef0578e5329f077c2319fd134f207c457a75038c10deb0b794acda7718a2434",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Privacy link in the primary navigation; the app navigated to /privacy showing the \"ROBI-X · PRIVACY\" page with heading \"AI ASSISTS. PEOPLE DECIDE.\" and the \"FOUR PRINCIPLES\" section.",
+    "startPath": "/",
+    "endPath": "/privacy",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · PRIVACY"
+      },
+      {
+        "role": "heading",
+        "name": "AI ASSISTS. PEOPLE DECIDE."
+      },
+      {
+        "text": "Robi-X is built to support people in their conversations, never to replace their judgment."
+      },
+      {
+        "text": "OUR PRINCIPLES"
+      },
+      {
+        "role": "heading",
+        "name": "FOUR PRINCIPLES"
+      },
+      {
+        "role": "heading",
+        "name": "PEOPLE STAY IN CONTROL"
+      },
+      {
+        "text": "Robi-X prepares summaries and answers. People decide what to keep, share or act on."
+      },
+      {
+        "role": "heading",
+        "name": "EVERYONE KNOWS ROBI-X IS THERE"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "AI-ASSISTED · HUMAN-LED · BUILT FOR REAL CONVERSATIONS"
+      },
+      {
+        "text": "THE AI THAT JOINS THE CONVERSATION"
+      },
+      {
+        "role": "heading",
+        "name": "BE IN THE MOMENT. ROBI-X REMEMBERS IT."
+      },
+      {
+        "text": "Robi-X joins the conversation as it happens. It listens, translates across 100+ languages, and gives every participant a clear summary in their own language. It assists. People decide."
+      },
+      {
+        "role": "link",
+        "name": "Explore Use Cases"
+      },
+      {
+        "role": "image",
+        "name": "A group of colleagues in conversation around a table, listening to one another"
+      },
+      {
+        "role": "heading",
+        "name": "WHERE ROBI-X HELPS"
+      },
+      {
+        "role": "heading",
+        "name": "A CHANCE CONVERSATION"
+      }
+    ],
+    "endWaitMs": 10725,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

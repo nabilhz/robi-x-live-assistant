@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-visual-polish",
+    "kind": "interactive",
+    "goal": "Home page shows the light WHAT ROBI-X DELIVERS band, lighter violet labels, unbroken ROBI-X, and the hero Get Started button opens the Get Started page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page",
+      "Press the Get Started button in the hero"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "WHAT ROBI-X DELIVERS"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "THE MOMENT"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "BE IN THE MOMENT. ROBI-X REMEMBERS IT."
+      },
+      {
+        "afterStep": 0,
+        "assert": "The WHAT ROBI-X DELIVERS section sits on a light #F4F7FB band with dark #0F172A text, alternating with the dark sections above and below"
+      },
+      {
+        "afterStep": 0,
+        "assert": "Small uppercase labels such as THE MOMENT and WITH ROBI-X render in the lighter violet #A78BFA"
+      },
+      {
+        "afterStep": 0,
+        "assert": "The name ROBI-X is not split across two lines in the hero heading or the section headings"
+      },
+      {
+        "afterStep": 1,
+        "expectPath": "/get-started"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "START YOUR FIRST CONVERSATION WITH ROBI-X"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "use-cases-stories",
+    "kind": "interactive",
+    "goal": "Use Cases stories show label once then headline, with corrected stories 1 and 4",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Use Cases page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "TWO PEOPLE. TWO LANGUAGES. ONE CLEAR CONVERSATION."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "You meet someone who could matter, a partner, a supplier, a new neighbour, but you don't share a language."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "A clear summary of what you agreed and who does what next."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "HELP PARENTS DESCRIBE WHAT REALLY HAPPENED."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Robi-X does not diagnose or give medical advice. It helps parents describe what happened. Healthcare professionals decide."
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "text": "A CHANCE CONVERSATION",
+          "count": 1
+        }
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "text": "A MOMENT AT HOME",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

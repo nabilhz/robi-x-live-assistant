@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "nav-larger",
+    "kind": "interactive",
+    "goal": "The top navigation page names are larger and easier to read on every page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the How It Works page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "How It Works"
+      },
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "link",
+          "name": "Use Cases"
+        }
+      },
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "link",
+          "name": "Why Robi-X"
+        }
+      },
+      {
+        "afterStep": 0,
+        "assert": "The navigation page names render at 17px with medium-bold weight and are clearly larger than before"
+      }
+    ]
+  }
+}

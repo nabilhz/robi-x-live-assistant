@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-copy-corrections",
+    "kind": "interactive",
+    "goal": "Home page shows the corrected card lines and the assists line only once in the violet strip",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Two people, two languages, one clear conversation."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Help parents describe what really happened, clearly and accurately."
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "text": "Robi-X assists. People decide.",
+          "count": 1
+        }
+      },
+      {
+        "afterStep": 0,
+        "expectText": "WHERE ROBI-X HELPS"
+      }
+    ]
+  }
+}

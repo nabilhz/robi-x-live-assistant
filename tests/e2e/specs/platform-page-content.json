@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "platform-page-content",
+    "kind": "interactive",
+    "goal": "Platform page shows the new intro, six feature cards and the TMUDFD text",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Platform page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Robi-X runs on the same platform behind Robi Care and Morshid, so every Robi-X conversation comes with everything TeleMeetUp already delivers."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "HD VIDEO AND CLEAR AUDIO"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "From the app, the web, or a simple phone call."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "DIAL ANY PHONE NUMBER"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "REAL-TIME TRANSLATION"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "TRANSLATED CHAT"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "SCREEN SHARING"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "RECORDING AND TRANSCRIPT"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Organisations can build their own multilingual, voice-enabled AI agents on TMUDFD without writing code, and add them to their own website."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Part of the TMU ecosystem:"
+      }
+    ]
+  }
+}

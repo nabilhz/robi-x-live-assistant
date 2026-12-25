@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T18:57:17.029Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Platform\"",
+        "target": {
+          "role": "link",
+          "name": "Platform"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "inner-page-titles-72px.e2e.ts::inner-page-titles-72px",
+      "targetId": "web",
+      "instructionDigest": "9f5fb4af132c2c1bda7641b370a430c7651ddba8629b55d05067356f62dd7752",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"Platform\" nav link; the app navigated to /platform showing the \"ROBI-X · THE PLATFORM\" eyebrow, the \"BUILT ON THE TMU · TELEMEETUP ENABLEMENT PLATFORM\" heading, six feature cards, and the TMUDFD section.",
+    "startPath": "/why-robi-x",
+    "endPath": "/platform",
+    "endAnchors": [
+      {
+        "text": "ROBI-X · THE PLATFORM"
+      },
+      {
+        "role": "heading",
+        "name": "BUILT ON THE TMU · TELEMEETUP ENABLEMENT PLATFORM"
+      },
+      {
+        "text": "Robi-X runs on the same platform behind Robi Care and Morshid, so every Robi-X conversation comes with everything TeleMeetUp already delivers."
+      },
+      {
+        "role": "heading",
+        "name": "HD VIDEO AND CLEAR AUDIO"
+      },
+      {
+        "text": "From the app, the web, or a simple phone call."
+      },
+      {
+        "role": "heading",
+        "name": "DIAL ANY PHONE NUMBER"
+      },
+      {
+        "text": "Bring anyone into the session with one call."
+      },
+      {
+        "role": "heading",
+        "name": "REAL-TIME TRANSLATION"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "ROBI-X · WHY ROBI-X"
+      },
+      {
+        "role": "heading",
+        "name": "AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT."
+      },
+      {
+        "text": "Most AI tools sit outside the conversation. You talk, then you copy the transcript in, then you read a summary that was written by something that was never there. Robi-X is different. It is present while people speak, and it works for the people in the room."
+      },
+      {
+        "role": "heading",
+        "name": "A DIFFERENT KIND OF ASSISTANT"
+      },
+      {
+        "role": "columnheader",
+        "name": "General AI assistants"
+      },
+      {
+        "text": "Robi-X"
+      },
+      {
+        "text": "Works after the conversation is over."
+      },
+      {
+        "text": "Works while the conversation is happening."
+      }
+    ],
+    "endWaitMs": 10688,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

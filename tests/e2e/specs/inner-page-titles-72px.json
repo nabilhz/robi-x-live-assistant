@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "inner-page-titles-72px",
+    "kind": "interactive",
+    "goal": "Each inner page title renders at 72px on desktop and smaller on mobile without overflowing",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      0
+    ],
+    "steps": [
+      "Open the Use Cases page",
+      "Open the How It Works page",
+      "Open the Why Robi-X page",
+      "Open the Platform page",
+      "Open the Privacy page",
+      "Open the Get Started page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "USE CASES"
+      },
+      {
+        "afterStep": 0,
+        "assert": "The Use Cases page title renders at 72px on desktop and is smaller on mobile without overflowing"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "HOW IT WORKS"
+      },
+      {
+        "afterStep": 1,
+        "assert": "The How It Works page title renders at 72px on desktop and is smaller on mobile without overflowing"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT."
+      },
+      {
+        "afterStep": 2,
+        "assert": "The Why Robi-X page title renders at 72px on desktop and is smaller on mobile without overflowing"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "BUILT ON THE TMU"
+      },
+      {
+        "afterStep": 3,
+        "assert": "The Platform page title renders at 72px on desktop and is smaller on mobile without overflowing"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "AI ASSISTS. PEOPLE DECIDE."
+      },
+      {
+        "afterStep": 4,
+        "assert": "The Privacy page title renders at 72px on desktop and is smaller on mobile without overflowing"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "START YOUR FIRST CONVERSATION WITH ROBI-X"
+      },
+      {
+        "afterStep": 5,
+        "assert": "The Get Started page title renders at 72px on desktop and is smaller on mobile without overflowing"
+      }
+    ]
+  }
+}

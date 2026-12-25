@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-hero-64px-kept",
+    "kind": "interactive",
+    "goal": "The Home page hero headline still renders at 64px and is unchanged",
+    "requirementIndexes": [
+      1
+    ],
+    "acceptanceCriteriaIndexes": [
+      1
+    ],
+    "steps": [
+      "Open the Home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "BE IN THE MOMENT."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "REMEMBERS IT."
+      },
+      {
+        "afterStep": 0,
+        "assert": "The Home page hero headline renders at 64px on desktop and is unchanged"
+      }
+    ]
+  }
+}

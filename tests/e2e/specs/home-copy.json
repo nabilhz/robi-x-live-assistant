@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-copy",
+    "kind": "interactive",
+    "goal": "Home page shows the corrected hero, the four uppercase help cards and the assists line only once in the violet strip",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "THE AI THAT JOINS THE CONVERSATION"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "BE IN THE MOMENT. ROBI-X REMEMBERS IT."
+      },
+      {
+        "afterStep": 0,
+        "expectText": "WHERE ROBI-X HELPS"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "A CHANCE CONVERSATION"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "THE LECTURE HALL"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "THE SEMINAR"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "A MOMENT AT HOME"
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "text": "Robi-X assists. People decide.",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

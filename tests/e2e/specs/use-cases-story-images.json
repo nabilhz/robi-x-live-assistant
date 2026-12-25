@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "use-cases-story-images",
+    "kind": "interactive",
+    "goal": "The Use Cases page shows the four new story photographs and a larger page title",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Use Cases page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Use Cases"
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "role": "image",
+          "count": 4
+        }
+      },
+      {
+        "afterStep": 0,
+        "assert": "Four story photographs load: a market stall with a seller holding a phone showing Robi-X, a lecture hall with a foreground laptop showing Robi-X, a seminar stage with a foreground attendee and a phone showing Robi-X, and a night-time parent holding a baby with a bedside phone showing Robi-X"
+      }
+    ]
+  }
+}

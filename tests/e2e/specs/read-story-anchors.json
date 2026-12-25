@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "read-story-anchors",
+    "kind": "interactive",
+    "goal": "Each Home READ THE STORY card opens the Use Cases page at its own story",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Home page",
+      "Press the Read the story link on the first help card",
+      "Open the Home page",
+      "Press the Read the story link on the second help card"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "WHERE ROBI-X HELPS"
+      },
+      {
+        "afterStep": 1,
+        "expectPath": "/use-cases"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "A CHANCE CONVERSATION"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "WHERE ROBI-X HELPS"
+      },
+      {
+        "afterStep": 3,
+        "expectPath": "/use-cases"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "THE LECTURE HALL"
+      }
+    ]
+  }
+}

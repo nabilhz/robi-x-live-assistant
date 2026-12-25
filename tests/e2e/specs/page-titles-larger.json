@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "page-titles-larger",
+    "kind": "interactive",
+    "goal": "Every other page shows its larger main title",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the How It Works page",
+      "Open the Why Robi-X page",
+      "Open the Platform page",
+      "Open the Privacy page",
+      "Open the Get Started page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "heading",
+          "name": "How It Works"
+        }
+      },
+      {
+        "afterStep": 1,
+        "expectText": "AI CAN SUMMARISE A CONVERSATION. ROBI-X IS PART OF IT."
+      },
+      {
+        "afterStep": 2,
+        "expectRole": {
+          "role": "heading",
+          "name": "Platform"
+        }
+      },
+      {
+        "afterStep": 3,
+        "expectText": "AI ASSISTS. PEOPLE DECIDE."
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Get Started"
+      }
+    ]
+  }
+}

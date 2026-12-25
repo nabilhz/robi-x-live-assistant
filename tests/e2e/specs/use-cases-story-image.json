@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "use-cases-story-image",
+    "kind": "interactive",
+    "goal": "Use Cases story 1 shows the replacement market stall photo and the page keeps its copy",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Use Cases page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "A CHANCE CONVERSATION"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "The moment"
+      },
+      {
+        "afterStep": 0,
+        "assert": "Story 1 shows a photo of two people at a market stall, one speaking on a phone, in warm natural light"
+      }
+    ]
+  }
+}
